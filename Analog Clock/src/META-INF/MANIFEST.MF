@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Icon: file:///C:/Users/mss2015/IdeaProjects/Analog%20Clock/res/Analog%20icon.ico
+Main-Class: analogclock.AnalogClock
+
